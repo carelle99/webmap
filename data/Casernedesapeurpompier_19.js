@@ -1,0 +1,1 @@
+var json_Casernedesapeurpompier_19 = {"type":"FeatureCollection","name":"Casernedesapeurpompier_19","crs":{"type":"name","properties":{"name":"urn:ogc:def:crs:OGC:1.3:CRS84"}},"features":[{"type":"Feature","properties":{"fid":"1","id":"1"},"geometry":{"type":"Point","coordinates":[11.549938190710311,3.868262186003678]}}]}
